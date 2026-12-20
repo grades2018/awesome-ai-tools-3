@@ -272,6 +272,7 @@ Note-taking, meeting tools, task management, and workflow enhancement.
 | [Granola](https://granola.ai) | AI-enhanced meeting notes | 💰 🖥️ |
 | [JobEmerge](https://www.jobemerge.work) | AI career copilot. One-time pricing, no auto-renewal. | 💰 🌐 |
 | [Mem](https://mem.ai) | Self-organizing AI workspace | 💰 🌐 |
+| [ReMynd](https://remyndai.com) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support | 💰 🖥️ |
 | [Motion](https://usemotion.com) | AI-powered calendar and task scheduler | 💵 🌐 |
 | [NotebookLM](https://notebook.google.com) | Google's AI research tool with source-grounded answers | 🟢 🌐 |
 | [Notion AI](https://www.notion.com) | AI layer across your entire Notion workspace | 💰 🌐 🖥️ |
